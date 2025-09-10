@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Desordenar"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"
+        android:id="@+id/btDes" />
+    <!-- NUEVO BOTÓN PARA SUBIR IMAGEN -->
+    <Button
+        android:id="@+id/btnUploadImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subir Imagen para Puzzle"
+        android:layout_below="@id/btDes"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Opcional: ImageView para mostrar la imagen seleccionada -->
+    <ImageView
+        android:id="@+id/imageViewPuzzle"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/btnUploadImage"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Imagen para el puzzle" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/imageViewPuzzle"
+        android:layout_centerInParent="true">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_centerInParent="true">
+
+            <ImageView
+                android:id="@+id/tva"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#F44336"
+                android:contentDescription="Pieza A del puzzle"
+                />
+            <ImageView
+                android:id="@+id/tvb"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#4CAF50"
+                android:contentDescription="Pieza B del puzzle"
+                />
+            <ImageView
+                android:id="@+id/tvc"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="   #BCDC3E"
+                android:contentDescription="Pieza C del puzzle"
+                />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_centerInParent="true">
+
+            <ImageView
+                android:id="@+id/tvd"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#673AB7"
+                android:contentDescription="Pieza D del puzzle"
+                />
+            <ImageView
+                android:id="@+id/tve"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#9C27B0"
+                android:contentDescription="Pieza E del puzzle"
+                />
+            <ImageView
+                android:id="@+id/tvf"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#FF5722"
+                android:contentDescription="Pieza F del puzzle"
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+
+            android:layout_centerInParent="true">
+
+            <ImageView
+                android:id="@+id/tvg"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#FF9800"
+                android:contentDescription="Pieza G del puzzle"
+                />
+            <ImageView
+                android:id="@+id/tvh"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#00BCD4"
+                android:contentDescription="Pieza H del puzzle"
+                />
+
+            <ImageView
+                android:id="@+id/tvx"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_margin="5dp"
+                android:scaleType="centerCrop"
+                android:background="#CFDDE7"
+                android:contentDescription="Pieza X del puzzle"
+                />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</RelativeLayout>
