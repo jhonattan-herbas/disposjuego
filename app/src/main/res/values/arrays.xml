@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="level_options">
+        <item>2x2</item>
+        <item>3x3</item>
+        <item>4x4</item>
+        <item>5x5</item>
+    </string-array>
+</resources>

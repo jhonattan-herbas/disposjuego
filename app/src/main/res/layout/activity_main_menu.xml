@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@android:color/black">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PUZZLE GAME"
+        android:textColor="#7EEF06"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Selector de Niveles -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona Nivel"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Botón 2x2 -->
+    <Button
+        android:id="@+id/btnLevel2x2"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="2x2 - Fácil"
+        android:textColor="#111111"
+        android:backgroundTint="#4CAF50"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón 3x3 -->
+    <Button
+        android:id="@+id/btnLevel3x3"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="3x3 - Normal"
+        android:textColor="#111111"
+        android:backgroundTint="#2196F3"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón 4x4 -->
+    <Button
+        android:id="@+id/btnLevel4x4"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="4x4 - Difícil"
+        android:textColor="#111111"
+        android:backgroundTint="#FF9800"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón 5x5 -->
+    <Button
+        android:id="@+id/btnLevel5x5"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="5x5 - Experto"
+        android:textColor="#111111"
+        android:backgroundTint="#F44336"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Botón Records -->
+    <Button
+        android:id="@+id/btnRecords"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="📊 Ver Records"
+        android:textColor="#111111"
+        android:backgroundTint="#7EEF06"
+        android:textSize="16sp"/>
+
+</LinearLayout>

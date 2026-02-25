@@ -11,16 +11,25 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme._27082025">
+
+        <!-- MENÚ PRINCIPAL (NUEVA ACTIVITY INICIAL) -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:configChanges="orientation|screenSize|keyboardHidden">
+            android:name=".MainMenuActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- ACTIVITIES DE PUZZLES -->
+        <activity android:name=".MainPuzzle2x2" android:exported="false"/>
+        <activity android:name=".MainActivity" android:exported="false"/> <!-- Tu 3x3 actual -->
+        <activity android:name=".MainPuzzle4x4" android:exported="false"/>
+        <activity android:name=".MainPuzzle5x5" android:exported="false"/>
+
+        <!-- ACTIVITY DE RECORDS -->
+        <activity android:name=".RecordsActivity" android:exported="false"/>
 
     </application>
 
